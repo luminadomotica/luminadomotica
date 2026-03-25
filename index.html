@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lúmina Domótica</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif;scroll-behavior:smooth}
+
+body{background:#0e0e0e;color:#fff;line-height:1.6}
+
+header{
+position:fixed;
+width:100%;
+background:#111;
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+border-bottom:1px solid #1f1f1f;
+z-index:1000
+}
+
+header h1{font-size:20px}
+header h1 a{color:#bbb;text-decoration:none;transition:0.3s}
+header h1 a:hover{color:#4da6ff}
+
+nav a{
+color:#bbb;
+margin-left:20px;
+text-decoration:none;
+transition:0.3s
+}
+
+nav a:hover{color:#4da6ff}
+
+section{padding:100px 40px;max-width:1100px;margin:auto}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(rgba(0,0,0,0.75),rgba(0,0,0,0.85)),
+url('living.jpg');
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat
+}
+
+.hero h2{font-size:42px;margin-bottom:20px}
+.hero p{color:#ddd;margin-bottom:30px;max-width:600px}
+
+.btn{
+background:#4da6ff;
+color:#000;
+padding:12px 25px;
+border-radius:8px;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+display:inline-block
+}
+
+.btn:hover{
+background:#70b8ff;
+transform:translateY(-2px)
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:40px
+}
+
+.card{
+background:#1a1a1a;
+padding:25px;
+border-radius:15px;
+border:1px solid #242424;
+transition:0.3s
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.02);
+box-shadow:0 20px 40px rgba(0,0,0,0.6);
+border:1px solid #4da6ff
+}
+
+.box{
+background:#1a1a1a;
+padding:30px;
+border-radius:20px;
+border:1px solid #242424;
+margin-top:30px
+}
+
+.process{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+margin-top:30px
+}
+
+.contact-btn{
+display:block;
+text-align:center;
+margin-top:15px;
+background:#4da6ff;
+color:#000;
+padding:12px;
+border-radius:8px;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s
+}
+
+.contact-btn:hover{
+background:#70b8ff;
+transform:translateY(-2px)
+}
+
+footer{
+text-align:center;
+padding:40px;
+border-top:1px solid #222;
+color:#aaa
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1><a href="#inicio">Lúmina Domótica</a></h1>
+<nav>
+<a href="#inicio">Inicio</a>
+<a href="#quees">Qué es</a>
+<a href="#domotizar">Domotizar</a>
+<a href="#proyectos">Proyectos</a>
+<a href="#contacto">Contacto</a>
+</nav>
+</header>
+
+<section id="inicio" class="hero">
+<h2>Automatización simple para tu hogar</h2>
+<p>Controlá luces, cortinas, aire acondicionado y dispositivos desde el celular con soluciones prácticas y sin obras.</p>
+<a class="btn" href="https://wa.me/5493416916395">Consultar por WhatsApp</a>
+</section>
+
+<section id="quees">
+<h2>Qué es Lúmina Domótica</h2>
+
+<div class="box">
+<p style="color:#aaa">
+Lúmina Domótica ofrece soluciones simples y accesibles para automatizar tu hogar en Rosario.
+Buscamos acercar la tecnología a casas y departamentos de forma práctica, clara y sin complicaciones.
+La idea es que cualquier persona pueda controlar su casa desde el celular y mejorar su comodidad diaria.
+</p>
+</div>
+</section>
+
+<section id="domotizar">
+<h2>Cómo podés domotizar tu casa</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Iluminación</h3>
+<p>Reemplazamos la tecla tradicional y agregamos control desde el celular conservando el control manual.</p>
+</div>
+
+<div class="card">
+<h3>Aires y TV</h3>
+<p>Controlá aire acondicionado, TV y otros dispositivos con controladores infrarrojos desde una sola app.</p>
+</div>
+
+<div class="card">
+<h3>Cortinas</h3>
+<p>Automatización mediante controladores a radiofrecuencia para abrir y cerrar cortinas de forma inteligente.</p>
+</div>
+
+<div class="card">
+<h3>Asistente de voz</h3>
+<p>Encendé luces y dispositivos hablando con Alexa o Google de manera simple y cómoda.</p>
+</div>
+
+</div>
+</section>
+
+<section id="proyectos">
+<h2>Cómo realizamos los proyectos</h2>
+
+<div class="process">
+
+<div class="card">
+<h3>Relevamiento</h3>
+<p>Analizamos el espacio y las necesidades del cliente.</p>
+</div>
+
+<div class="card">
+<h3>Asesoramiento</h3>
+<p>Recomendamos la mejor solución según el hogar.</p>
+</div>
+
+<div class="card">
+<h3>Instalación</h3>
+<p>Configuramos todo para que funcione correctamente.</p>
+</div>
+
+<div class="card">
+<h3>Entrega</h3>
+<p>El sistema queda listo para usar y funcionando.</p>
+</div>
+
+</div>
+</section>
+
+<section id="contacto">
+<h2>Contacto</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>WhatsApp</h3>
+<p>Consultanos sin compromiso</p>
+<a class="contact-btn" href="https://wa.me/5493416916395">WhatsApp</a>
+</div>
+
+<div class="card">
+<h3>Instagram</h3>
+<p>Seguinos para ver proyectos y contenido</p>
+<a class="contact-btn" href="https://instagram.com/luminadomotica">Instagram</a>
+</div>
+
+<div class="card">
+<h3>Ubicación</h3>
+<p>Rosario, Santa Fe, Argentina</p>
+</div>
+
+</div>
+</section>
+
+<footer>
+<p>Lúmina Domótica - Rosario</p>
+</footer>
+
+</body>
+</html>
